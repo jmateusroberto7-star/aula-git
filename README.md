@@ -28,12 +28,12 @@ Is
 
 6. Abra o arquivo index.html no navegador para visualizar a página!
    Comandos Git foram usados para criar esse projeto
-
- git init
- git add.
- git commit -m "Primeiro commit: estrutura inicial do projeto"
- git log --oneline
- git status
+   ## bash
+   git init
+   git add.
+  git commit -m "Primeiro commit: estrutura inicial do projeto"
+  git log --oneline
+  git status
   
   
   ## Autor
